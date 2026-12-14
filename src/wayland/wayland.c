@@ -294,7 +294,7 @@ static void handle_global(void *data, struct wl_registry *registry,
 static void handle_global_remove(void *data, struct wl_registry *registry,
                                  uint32_t name) {
   UNUSED(registry);
-  __debug__("Hadling wayland global remove\n");
+  __debug__("Handling wayland global remove\n");
   struct state *state = data;
   struct output *output, *tmp;
   wl_list_for_each_safe(output, tmp, &state->outputs, link) {
