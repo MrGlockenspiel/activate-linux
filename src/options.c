@@ -216,7 +216,7 @@ void print_help(const char *const file_name) {
   HELP("-q, --quiet \t\t\tBecome completely silent");
   HELP("-G, --gamescope \t\tRun as an external gamescope overlay (EXPERIMENTAL)");
 #ifdef X11
-  HELP("-S, --force-xshape \t\tUse the X11 shaping extention for rendering fake transparency.");
+  HELP("-S, --force-xshape \t\tUse the X11 shaping extension for rendering fake transparency.");
 #endif
 #ifdef LIBCONFIG
   HELP("-C, --config-file \t\tLoad options from an external configuration file");
